@@ -1,0 +1,10 @@
+com\climalert\demo\model\WeatherRecord.class
+com\climalert\demo\repository\WeatherRecordRepository.class
+com\climalert\demo\service\EmailNotificationService.class
+com\climalert\demo\job\MonitoreoClimaJob.class
+com\climalert\demo\dto\WeatherApiResponse.class
+com\climalert\demo\dto\WeatherApiResponse$Condicion.class
+com\climalert\demo\job\AlertasClimaticasJob.class
+com\climalert\demo\DemoApplication.class
+com\climalert\demo\dto\WeatherApiResponse$Actual.class
+com\climalert\demo\service\WeatherApiClient.class

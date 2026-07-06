@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: climalert
+  datasource:
+    url: jdbc:h2:mem:climalertdb
+    driverClassName: org.h2.Driver
+    username: sa
+    password: password
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+  h2:
+    console:
+      enabled: true
+  mail:
+    host: localhost
+    port: 1025
+    username: 
+    password: 
+    properties:
+      mail:
+        smtp:
+          auth: false
+          starttls:
+            enable: false
+
+climalert:
+  weather-api:
+    url: http://api.weatherapi.com/v1/current.json
+    key: eccc776741c34c5caa9234308260507
+    location: Buenos Aires
